@@ -210,6 +210,7 @@ The skill also auto-triggers when you reference "my notes", "Bear notes", or say
 
 - macOS with [Bear](https://bear.app) installed
 - Node.js 18+
+- MCP dependencies (`@modelcontextprotocol/sdk`, `better-sqlite3`) are not bundled. The plugin's SessionStart hook runs `npm install` in its `mcp/` folder the first time, so the Bear tools may only show up from your second session. If they never do, run `npm install` yourself in the installed plugin's `mcp/` directory (under `~/.claude/plugins/`) and restart Claude Code.
 
 ---
 
@@ -256,6 +257,7 @@ Bundles an MCP server wrapping `xcrun simctl` and AppleScript for complete simul
 
 - macOS with Xcode installed
 - Node.js 18+
+- MCP dependencies (`@modelcontextprotocol/sdk`) are not bundled and nothing installs them for you. After installing the plugin, run `npm install` in its `mcp/` directory (under `~/.claude/plugins/`) and restart Claude Code, or the simulator tools won't load. Plugin updates land in a fresh directory, so repeat after each update.
 
 ---
 
