@@ -6,6 +6,12 @@
   },
   "plugins": [
     {
+      "name": "captain",
+      "description": "Pirate-themed state machine for executing complex plans. ASCII helm, HITL gates with accept/redirect/rewind, git checkpoints at every node. Inspired by strongdm/attractor NLSpecs.",
+      "source": "./plugins/captain",
+      "category": "productivity"
+    },
+    {
       "name": "debate",
       "description": "Adversarial debate with three AI subagents — Proponent argues for, Critic argues against, Judge delivers verdict. Stress-test any plan or decision.",
       "source": "./plugins/debate",
